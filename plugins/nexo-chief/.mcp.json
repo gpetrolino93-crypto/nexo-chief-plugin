@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "nexo-chief": {
+      "type": "http",
+      "url": "https://nexo-agent-os.gpetrolino93.chatgpt.site/mcp",
+      "auth": "chatgpt"
+    }
+  }
+}
