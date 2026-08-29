@@ -1,0 +1,24 @@
+{
+  "name": "nexo-chief",
+  "version": "0.1.0+codex.20260829162141",
+  "description": "Conecta o Codex ao Chief e aos agentes do Nexo.",
+  "author": {
+    "name": "Guilherme Petrolino"
+  },
+  "interface": {
+    "displayName": "Nexo Chief",
+    "shortDescription": "Chief e agentes operacionais do Nexo.",
+    "longDescription": "Delega tarefas ao Chief do Nexo, que coordena Parcerias, Supply Chain e Missões com fontes vivas, auditoria e limite mensal de custos.",
+    "developerName": "Guilherme Petrolino",
+    "category": "Productivity",
+    "capabilities": ["Multi-agent", "Connected sources", "Audited actions"],
+    "websiteURL": "https://nexo-agent-os.gpetrolino93.chatgpt.site",
+    "defaultPrompt": [
+      "Delegue esta demanda ao Chief do Nexo.",
+      "Consulte o Nexo e consolide o resultado aqui.",
+      "Mostre o consumo mensal atual do Nexo."
+    ],
+    "brandColor": "#173D2D"
+  },
+  "mcpServers": "./.mcp.json"
+}
